@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>直击“漂白鸡爪”——守护舌尖上的安全</title>
+<style>
+:root{
+    --red:#C41E3A;
+    --gray:#F5F5F5;
+    --orange:#FFA500;
+    --dark:#333;
+}
+*{
+    margin:0; padding:0;
+    box-sizing:border-box;
+    font-family:"思源黑体",sans-serif;
+}
+body{
+    background:#fff;
+    color:var(--dark);
+    line-height:1.7;
+}
+.container{
+    width:90%; max-width:1200px;
+    margin:0 auto;
+}
+a{text-decoration:none; color:inherit;}
+ul{list-style:none;}
+
+/* 头部 */
+header{
+    background:#fff;
+    box-shadow:0 2px 5px #0002;
+    position:sticky; top:0; z-index:99;
+}
+.header-inner{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:10px 0;
+}
+.logo{
+    font-size:20px; font-weight:bold; color:var(--red);
+}
+nav ul{
+    display:flex; gap:20px;
+}
+nav a{
+    padding:6px 10px; border-radius:4px;
+}
+nav a:hover, nav a.active{
+    background:var(--red); color:#fff;
+}
+.header-right{
+    display:flex; align-items:center; gap:10px;
+}
+.search{
+    padding:6px; border:1px solid #ccc; border-radius:4px;
+}
+.btn{
+    background:var(--orange); color:#fff;
+    padding:6px 12px; border-radius:4px;
+    border:none; cursor:pointer;
+}
+
+/* Banner */
+.banner{
+    background:var(--gray);
+    text-align:center;
+    padding:60px 20px;
+}
+.banner h1{
+    font-size:36px; color:var(--red); margin-bottom:10px;
+}
+.banner p{
+    font-size:18px; margin-bottom:20px;
+}
+.btn-red{
+    background:var(--red); color:#fff;
+    padding:10px 20px; border-radius:4px;
+    display:inline-block;
+}
+
+/* 时间轴 */
+.timeline{
+    display:flex; justify-content:center; gap:20px;
+    padding:30px 0;
+    flex-wrap:wrap;
+}
+.timeline-item{
+    background:var(--gray);
+    padding:15px; border-radius:8px;
+    width:280px; text-align:center;
+}
+.timeline-item.active{
+    background:var(--red); color:#fff;
+}
+
+/* 栏目通用 */
+.section{
+    padding:50px 0;
+}
+.section-title{
+    font-size:26px; color:var(--red);
+    margin-bottom:30px;
+    border-left:5px solid var(--red);
+    padding-left:10px;
+}
+.grid-2{
+    display:grid; grid-template-columns:1fr 1fr; gap:30px;
+}
+.grid-3{
+    display:grid; grid-template-columns:repeat(3,1fr); gap:20px;
+}
+.card{
+    background:var(--gray);
+    padding:20px; border-radius:8px;
+}
+img{
+    max-width:100%; border-radius:6px;
+}
+
+/* 曝光台 */
+.news-list li{
+    padding:10px 0;
+    border-bottom:1px solid #ddd;
+}
+.news-list li span{
+    color:var(--red); font-size:14px;
+}
+
+/* 科普实验室 */
+.test-box{
+    background:#fff; border:1px solid #ccc;
+    padding:20px; border-radius:8px;
+    margin-top:20px;
+}
+
+/* 互动区 */
+.form-item{
+    margin:10px 0;
+}
+.form-item label{
+    display:block; margin-bottom:5px;
+}
+.form-item input, .form-item textarea{
+    width:100%; padding:8px; border:1px solid #ccc; border-radius:4px;
+}
+
+/* 底部 */
+footer{
+    background:var(--red); color:#fff;
+    text-align:center;
+    padding:30px 0;
+    margin-top:50px;
+}
+
+/* 响应式 */
+@media (max-width:768px){
+    .header-inner{flex-direction:column; gap:10px;}
+    nav ul{gap:10px;}
+    .grid-2,.grid-3{grid-template-columns:1fr;}
+    .banner h1{font-size:28px;}
+}
+</style>
+</head>
+<body>
+
+<!-- 头部 -->
+<header>
+    <div class="container header-inner">
+        <div class="logo">直击漂白鸡爪 · 守护舌尖安全</div>
+        <nav>
+            <ul>
+                <li><a href="#expose" class="active">曝光台</a></li>
+                <li><a href="#investigate">深度调查</a></li>
+                <li><a href="#lab">科普实验室</a></li>
+                <li><a href="#action">我们在行动</a></li>
+                <li><a href="#talk">你说我说</a></li>
+                <li><a href="#policy">政策速递</a></li>
+            </ul>
+        </nav>
+        <div class="header-right">
+            <input type="text" class="search" placeholder="搜索...">
+            <button class="btn">我要举报</button>
+        </div>
+    </div>
+</header>
+
+<!-- Banner -->
+<section class="banner">
+    <div class="container">
+        <h1>直击“漂白鸡爪”</h1>
+        <p>守护舌尖上的安全 | 3·15晚会曝光追踪 | 工业双氧水危害 | 辨别方法与维权通道</p>
+        <a href="#expose" class="btn-red">立即进入专题</a>
+    </div>
+</section>
+
+<!-- 时间轴 -->
+<section class="timeline container">
+    <div class="timeline-item active">
+        <h3>爆发期</h3>
+        <p>3.15-3.17<br>事件曝光 · 快速响应</p>
+    </div>
+    <div class="timeline-item">
+        <h3>追踪期</h3>
+        <p>3.18-3.21<br>深度调查 · 科普教育</p>
+    </div>
+    <div class="timeline-item">
+        <h3>反思期</h3>
+        <p>3.22-3.25<br>行业整改 · 长效机制</p>
+    </div>
+</section>
+
+<!-- 曝光台 -->
+<section id="expose" class="section container">
+    <h2 class="section-title">曝光台 · 最新动态</h2>
+    <div class="grid-2">
+        <div>
+            <img src="C:\Users\Administrator\Desktop\1\5.avif" alt="查处现场">
+            <p style="margin-top:10px; color:#666;">央视3·15晚会曝光画面：车间污水横流、鸡爪随意堆放在肮脏地面</p>
+        </div>
+        <div class="card">
+            <h3>最新曝光列表</h3>
+            <ul class="news-list">
+                <li><span>3月15日</span> 央视3·15晚会曝光蜀福香、曾巧食品等企业违规使用工业双氧水漂白鸡爪</li>
+                <li><span>3月16日</span> 多家电商平台紧急下架“乖媳妇”“蜀福香”等问题产品</li>
+                <li><span>3月17日</span> 市场监管总局赴四川、重庆开展专项执法检查，查封涉事生产线</li>
+                <li><span>3月18日</span> 广州增城查获700公斤“毒鸡爪”，黑作坊用双氧水、氢氧化钠加工</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- 深度调查 -->
+<section id="investigate" class="section container">
+    <h2 class="section-title">深度调查 · 黑色产业链揭秘</h2>
+    <div class="grid-2">
+        <div class="card">
+            <h3>采访视频（点击播放）</h3>
+           <video controls width="100%" style="border-radius:6px;">
+    <source src="file:///C:/Users/Administrator/Desktop/1/6.mp4" type="video/mp4">
+</video>
+            <p>记者采访发现：买家感到震惊，事件发生之前不知道双氧水是什么</p>
+        </div>
+        <div class="card">
+            <h3>违法手段全揭秘</h3>
+            <p><strong>1. 原料：</strong>采购变质、低价鸡爪，降低成本</p>
+            <p><strong>2. 漂白：</strong>使用35%工业双氧水浸泡，鸡爪变白、增重15%以上</p>
+            <p><strong>3. 掩盖：</strong>双氧水掩盖腐败异味，延长保质期</p>
+            <p><strong>4. 流通：</strong>低价倾销，500克售价低至15元，流向全国市场</p>
+        </div>
+    </div>
+    <div class="grid-2" style="margin-top:30px;">
+        <div class="card">
+            <h3>涉事企业名单</h3>
+            <ul>
+                <li>四川省蜀福香食品有限责任公司</li>
+                <li>重庆市曾巧食品有限公司</li>
+                <li>成都明扬食品（代加工）</li>
+                <li>广州增城黄某享黑作坊</li>
+            </ul>
+        </div>
+        <div class="card">
+            <h3>专家解读：为何屡禁不止？</h3>
+            <p>食品专家表示：工业双氧水成本仅为食品级的1/10，暴利驱动下，小作坊与部分企业铤而走险。同时，基层监管存在盲区，检测设备不足，导致违法难以被及时发现。</p>
+        </div>
+    </div>
+</section>
+
+<!-- 科普实验室 -->
+<section id="lab" class="section container">
+    <h2 class="section-title">科普实验室 · 一分钟辨别漂白鸡爪</h2>
+    <div class="grid-2">
+        <div>
+            <h3>一看二闻三摸 · 快速辨别</h3>
+            <div style="display:flex; gap:15px; margin:20px 0;">
+                <div>
+                    <img src="C:\Users\Administrator\Desktop\1\2.jpg" alt="正常鸡爪">
+                    <p><strong>正常鸡爪</strong><br>自然淡黄/米白，肉质紧实</p>
+                </div>
+                <div>
+                    <img src="C:\Users\Administrator\Desktop\1\3.jpg" alt="漂白鸡爪">
+                    <p><strong>漂白鸡爪</strong><br>惨白无层次，肉质松散</p>
+                </div>
+            </div>
+            <p><strong>1. 看颜色：</strong>警惕惨白、均匀无瑕疵的鸡爪</p>
+            <p><strong>2. 闻气味：</strong>有消毒水、刺鼻化学味，坚决不买</p>
+            <p><strong>3. 摸质地：</strong>软烂、一捏就变形，无弹性</p>
+        </div>
+        <div class="card">
+            <h3>工业双氧水危害 · 必看</h3>
+            <p>双氧水（过氧化氢）是强氧化剂，工业级含铅、砷等重金属，严禁用于食品。</p>
+            <p><strong>急性危害：</strong>灼伤口腔、食道黏膜，引发恶心、腹痛，高浓度可致胃穿孔</p>
+            <p><strong>慢性危害：</strong>长期摄入损伤肝肾功能、神经系统，增加致癌风险</p>
+            <p><strong>法律红线：</strong>GB 2760明确禁止双氧水用于鸡爪加工，违法可追究刑责</p>
+
+            <div class="test-box">
+                <h4>小测试：漂白鸡爪常用非法添加剂？</h4>
+                <p>A. 食盐 &nbsp;&nbsp; B. 工业双氧水 &nbsp;&nbsp; C. 柠檬酸</p>
+                <button class="btn" style="margin-top:10px;">提交答案</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 我们在行动 -->
+<section id="action" class="section container">
+    <h2 class="section-title">我们在行动 · 三方联动守护安全</h2>
+    <div class="grid-3">
+        <div class="card">
+            <h3>监管部门：从严执法</h3>
+            <img src="C:\Users\Administrator\Desktop\1\4.webp" alt="执法现场">
+            <p>市场监管总局开展专项整治，查封涉事生产线，下架问题产品，严厉追责</p>
+        </div>
+        <div class="card">
+            <h3>行业协会：自律倡议</h3>
+            <p>中国食品工业协会发布《鸡爪加工行业自律公约》，要求企业严格遵守食品安全标准，杜绝非法添加，建立溯源体系，接受社会监督。已有200余家企业签署公约。</p>
+        </div>
+        <div class="card">
+            <h3>正规企业：安全承诺</h3>
+            <ul>
+                <li>严格执行SC生产许可</li>
+                <li>拒绝工业级添加剂，只用食品级原料</li>
+                <li>公开配料表与检测报告</li>
+                <li>产品可全程溯源</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<!-- 你说我说 -->
+<section id="talk" class="section container">
+    <h2 class="section-title">你说我说 · 全民监督平台</h2>
+    <div class="grid-2">
+        <div class="card">
+            <h3>我要举报 · 线索提交</h3>
+            <div class="form-item">
+                <label>产品名称</label>
+                <input type="text" placeholder="请输入问题鸡爪品牌/名称">
+            </div>
+            <div class="form-item">
+                <label>购买地点</label>
+                <input type="text" placeholder="XX超市/XX市场/线上平台">
+            </div>
+            <div class="form-item">
+                <label>问题描述</label>
+                <textarea rows="4" placeholder="颜色过白、气味刺鼻、肉质异常等"></textarea>
+            </div>
+            <div class="form-item">
+                <label>上传图片</label>
+                <input type="file">
+            </div>
+            <button class="btn-red">提交举报</button>
+        </div>
+        <div>
+            <div class="card">
+                <h3>网友曝光（先审后发）</h3>
+                <div style="margin:15px 0; padding-bottom:15px; border-bottom:1px solid #ddd;">
+                    <strong>网友A</strong>（3月19日）：XX超市散装鸡爪白得发亮，闻着有消毒水味，不敢买了！
+                </div>
+                <div style="margin:15px 0; padding-bottom:15px; border-bottom:1px solid #ddd;">
+                    <strong>网友B</strong>（3月20日）：买过一次“惨白鸡爪”，吃着发苦，以后只敢买颜色正常的！
+                </div>
+            </div>
+            <div class="card" style="margin-top:20px;">
+                <h3>专家答疑时间</h3>
+                <p>每周三、周五 20:00-21:00 食品安全专家在线答疑</p>
+                <p>下期主题：如何识别食品非法添加？</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- 政策速递 -->
+<section id="policy" class="section container">
+    <h2 class="section-title">政策速递 · 法规与维权指南</h2>
+    <div class="grid-2">
+        <div class="card">
+            <h3>核心法规</h3>
+            <p><strong>《食品安全法》第三十三条：</strong>食品生产经营应符合卫生标准，禁止使用有毒有害非食品原料</p>
+            <p><strong>GB 2760-2024：</strong>过氧化氢仅限特定行业，鸡爪加工严禁使用</p>
+            <p><strong>《刑法》第一百四十四条：</strong>生产销售有毒有害食品，最高可判十年以上有期徒刑</p>
+        </div>
+        <div class="card">
+            <h3>维权流程（12315）</h3>
+            <p>1. 保留证据：产品包装、小票、照片、视频</p>
+            <p>2. 拨打12315或通过官网/APP举报</p>
+            <p>3. 提交证据，说明问题与诉求（退款/赔偿）</p>
+            <p>4. 等待市场监管部门处理，依法维权</p>
+        </div>
+    </div>
+</section>
+
+<!-- 底部 -->
+<footer>
+    <div class="container">
+        <p>策划：融合新闻学课程 | 主办：食品安全监督平台</p>
+        <p>举报电话：12315 | 数据来源：央视3·15晚会、市场监管总局、权威媒体报道</p>
+        <p>© 2026 守护舌尖上的安全 ·  All Rights Reserved</p>
+    </div>
+</footer>
+
+</body>
+</html>
